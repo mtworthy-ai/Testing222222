@@ -4,6 +4,10 @@ A static homepage for Rooster Marketing, rebuilt with extra visual flair while k
 established structure and UX: header nav → hero → client strip → services → work → stats →
 sectors → testimonials → news → contact CTA → footer.
 
+The palette matches the live site: off-white backgrounds (`#faf9f9` / `#edebeb`), near-black
+ink (`#1d1d1b` / `#383c3c`) and the signature rooster red (`#f64438`), with serif display
+headings over an Open Sans body.
+
 ## Flair layer (all progressive enhancement)
 
 - Ambient animated gradient blobs + grain background
