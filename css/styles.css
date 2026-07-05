@@ -438,6 +438,20 @@ img, svg { display: block; max-width: 100%; }
 .news-card__more { color: var(--text-dim); font-size: 14px; transition: color 0.3s; }
 .news-card:hover .news-card__more { color: var(--accent); }
 
+/* ---------- proud to support ---------- */
+.support { padding: clamp(40px, 5vw, 64px) 0; border-top: 1px solid var(--line); }
+.support__list {
+  list-style: none;
+  display: flex; flex-wrap: wrap; gap: 14px 44px; justify-content: center;
+}
+.support__list li {
+  font-family: var(--font-display); font-weight: 700; font-size: 19px;
+  color: rgba(29, 29, 27, 0.45);
+  transition: color 0.3s, transform 0.35s var(--ease-out);
+  cursor: default;
+}
+.support__list li:hover { color: var(--accent-deep); transform: translateY(-2px); }
+
 /* ---------- CTA ---------- */
 .cta__card {
   position: relative; text-align: center;
